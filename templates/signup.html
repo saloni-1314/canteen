@@ -1,0 +1,126 @@
+{% extends "base.html" %}
+{% block title %}Sign Up - Campus Canteen{% endblock %}
+
+{% block content %}
+<div class="container">
+    <div class="row justify-content-center">
+        <div class="col-md-6 col-lg-5">
+            <div class="card shadow">
+                <div class="card-body p-5">
+                    <div class="text-center mb-4">
+                        <div class="display-4 text-primary mb-3">
+                            <i class="fas fa-user-plus"></i>
+                        </div>
+                        <h2 class="card-title text-primary">Join Campus Canteen!</h2>
+                        <p class="text-muted">Create your account and start ordering</p>
+                    </div>
+                    
+                    <form method="POST">
+                        <div class="mb-3">
+                            <label for="username" class="form-label">
+                                <i class="fas fa-user"></i> Username
+                            </label>
+                            <input type="text" class="form-control" id="username" name="username" required 
+                                   placeholder="Choose a username">
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="email" class="form-label">
+                                <i class="fas fa-envelope"></i> Email Address
+                            </label>
+                            <input type="email" class="form-control" id="email" name="email" required 
+                                   placeholder="your.email@university.edu">
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="password" class="form-label">
+                                <i class="fas fa-lock"></i> Password
+                            </label>
+                            <input type="password" class="form-control" id="password" name="password" required 
+                                   placeholder="Create a strong password">
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="confirm_password" class="form-label">
+                                <i class="fas fa-lock"></i> Confirm Password
+                            </label>
+                            <input type="password" class="form-control" id="confirm_password" name="confirm_password" required 
+                                   placeholder="Confirm your password">
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="role" class="form-label">
+                                <i class="fas fa-user-tag"></i> I am a...
+                            </label>
+                            <select class="form-select" id="role" name="role" required>
+                                <option value="">Select your role</option>
+                                <option value="student">
+                                    <i class="fas fa-graduation-cap"></i> Student - Order from campus vendors
+                                </option>
+                                <option value="vendor">
+                                    <i class="fas fa-store"></i> Vendor - Sell food on campus
+                                </option>
+                                <option value="admin">
+                                    <i class="fas fa-user-shield"></i> Admin - Manage the platform
+                                </option>
+                            </select>
+                        </div>
+                        
+                        <div class="mb-3 form-check">
+                            <input type="checkbox" class="form-check-input" id="terms" required>
+                            <label class="form-check-label" for="terms">
+                                I agree to the <a href="#" class="text-decoration-none">Terms of Service</a> and 
+                                <a href="#" class="text-decoration-none">Privacy Policy</a>
+                            </label>
+                        </div>
+                        
+                        <div class="mb-3 form-check">
+                            <input type="checkbox" class="form-check-input" id="newsletter">
+                            <label class="form-check-label" for="newsletter">
+                                Send me updates about new vendors and promotions
+                            </label>
+                        </div>
+                        
+                        <div class="d-grid gap-2">
+                            <button type="submit" class="btn btn-primary btn-lg">
+                                <i class="fas fa-user-plus"></i> Create Account
+                            </button>
+                        </div>
+                    </form>
+                    
+                    <hr class="my-4">
+                    
+                    <div class="text-center">
+                        <p class="text-muted">Already have an account?</p>
+                        <a href="{{ url_for('login') }}" class="btn btn-outline-primary">
+                            <i class="fas fa-sign-in-alt"></i> Sign In
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Benefits -->
+            <div class="row mt-4">
+                <div class="col-4 text-center">
+                    <div class="text-primary mb-2">
+                        <i class="fas fa-clock fs-4"></i>
+                    </div>
+                    <small class="text-muted">Quick Orders</small>
+                </div>
+                <div class="col-4 text-center">
+                    <div class="text-success mb-2">
+                        <i class="fas fa-truck fs-4"></i>
+                    </div>
+                    <small class="text-muted">Fast Delivery</small>
+                </div>
+                <div class="col-4 text-center">
+                    <div class="text-warning mb-2">
+                        <i class="fas fa-star fs-4"></i>
+                    </div>
+                    <small class="text-muted">Best Quality</small>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
