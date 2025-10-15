@@ -14,6 +14,7 @@ A fully functional Flask web application for campus canteen ordering with Postgr
   - Added proper role-based access control and authorization
   - Created vendor CRUD operations for menu management
   - Implemented real order tracking for students
+  - **Fixed type checker errors**: Added TYPE_CHECKING type stubs for SQLAlchemy models to resolve LSP diagnostics
 
 - **2024-09-24**: Initial implementation of Multi-Vendor Campus Canteen Ordering System
   - Created Flask application with session-based cart management
